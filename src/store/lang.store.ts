@@ -9,7 +9,7 @@ interface LangState {
 export const useLangStore = create<LangState>()(
 	persist(
 		set => ({
-			currentLang: "uz",
+			currentLang: "en",
 			setLang: lang => set({ currentLang: lang }),
 		}),
 		{ name: "planny-lang" },

@@ -2,7 +2,7 @@
 import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 import { Button } from "../../ui/Button";
-import { useLangStore } from "@/store/useLangStore";
+import { useLangStore } from "@/store/lang.store";
 import { heroContent } from "./Hero.content";
 
 const Hero = () => {

@@ -1,10 +1,12 @@
 "use client";
 import Image from "next/image";
 import Link from "next/link";
-import { Button } from "@/components/ui/Button"; // Avvalgi xabarda yaratgan Button komponentimiz
+import { Button } from "@/components/ui/Button";
 import { LanguageSwitcher } from "../../shared/LanguageSwitcher";
 import { navContent } from "./navbar.content";
-import { useLangStore } from "@/store/useLangStore";
+import { useLangStore } from "@/store/lang.store";
+import Brand from "@/constants/logo";
+
 export default function Navbar() {
 	const { currentLang } = useLangStore();
 	const t = navContent[currentLang];
@@ -13,13 +15,15 @@ export default function Navbar() {
 			<div className='max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between'>
 				<Link href='/' className='flex items-center gap-3'>
 					<Image
-						src='/logo/logo-DQ6H1IUW.png'
-						alt='Planny Life'
-						width={40} // O'lchamini o'zingizga moslang
-						height={40} // O'lchamini o'zingizga moslang
+						src={Brand.logoUrl}
+						alt={Brand.name}
+						width={40}
+						height={40}
 						priority
 					/>
-					<span className='text-xl font-bold text-foreground'>Planny Life</span>
+					<span className='text-xl font-bold text-foreground'>
+						{Brand.name}
+					</span>
 				</Link>
 
 				<div className='flex items-center gap-5'>

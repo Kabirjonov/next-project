@@ -1,6 +1,7 @@
+"use client";
 import Image from "next/image";
 import Link from "next/link";
-import React from "react";
+import Brand from "@/constants/logo";
 
 export default function Footer() {
 	return (
@@ -9,14 +10,14 @@ export default function Footer() {
 				{/* Logotip va Copyright */}
 				<div className='flex items-center gap-3 group'>
 					<Image
-						src='/logo/logo-DQ6H1IUW.png'
-						alt='Planny Life Logo'
+						src={Brand.logoUrl}
+						alt={Brand.name}
 						height={32}
 						width={32}
 						className='opacity-80 group-hover:opacity-100 transition-opacity duration-500'
 					/>
 					<p className='text-muted-foreground hover:text-foreground text-sm transition-colors duration-500 ease-in-out cursor-default text-gray-500'>
-						© 2025 Planny Life. All rights reserved.
+						© 2025 {Brand.name}. All rights reserved.
 					</p>
 				</div>
 

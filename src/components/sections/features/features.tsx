@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { useLangStore } from "@/store/useLangStore";
+import { useLangStore } from "@/store/lang.store";
 import { featuresContent } from "./features.content";
 import { cn } from "@/lib/utils";
 import {

@@ -4,6 +4,7 @@ import React from "react";
 import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 import { Button } from "../ui/Button";
+import Brand from "@/constants/logo";
 
 const Cta = () => {
 	return (
@@ -17,8 +18,8 @@ const Cta = () => {
 					<div className='relative w-20 h-20'>
 						{/* Logotip fayli manzili */}
 						<Image
-							src='/logo/logo-DQ6H1IUW.png'
-							alt='Planny Life Logo'
+							src={Brand.logoUrl}
+							alt={Brand.name}
 							fill
 							className='object-contain drop-shadow-[0_0_20px_rgba(59,130,246,0.3)]'
 						/>

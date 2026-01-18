@@ -2,7 +2,7 @@
 import React, { useState, useRef, useEffect } from "react";
 import { Globe, ChevronDown } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { useLangStore } from "@/store/useLangStore";
+import { useLangStore } from "@/store/lang.store";
 
 const languages = [
 	{ code: "en", name: "English", flag: "🇬🇧" },
