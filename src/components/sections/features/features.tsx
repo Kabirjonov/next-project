@@ -1,8 +1,6 @@
 "use client";
 
-import React from "react";
-import { useLangStore } from "@/store/lang.store";
-import { featuresContent } from "./features.content";
+import { useTranslation } from "react-i18next";
 import { cn } from "@/lib/utils";
 import {
 	CheckCircle2,
@@ -19,7 +17,11 @@ import {
 	Star,
 } from "lucide-react";
 
-// Ikonkalarni tartib bilan massivga joylaymiz
+interface Feature {
+	title: string;
+	desc: string;
+}
+
 const icons = [
 	CheckCircle2,
 	Target,
@@ -36,24 +38,32 @@ const icons = [
 ];
 
 const Features = () => {
-	const { currentLang } = useLangStore();
-	const t = featuresContent[currentLang];
+	const { t } = useTranslation();
+
+	const features: Feature[] = t("features.items", {
+		returnObjects: true,
+		defaultValue: [],
+	});
+
+	if (!Array.isArray(features) || features.length === 0) {
+		return null;
+	}
 
 	return (
-		<section className='py-24 bg-background'>
+		<section className='py-24 bg-background' id='features'>
 			<div className='container mx-auto px-6'>
 				<div className='text-center mb-16'>
 					<h2 className='text-3xl md:text-5xl font-bold text-white mb-4'>
-						{t.heading}
+						{t("features.heading")}
 					</h2>
 					<p className='text-muted-foreground text-lg max-w-2xl mx-auto'>
-						{t.subHeading}
+						{t("features.subHeading")}
 					</p>
 				</div>
 
 				<div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6'>
-					{t.items.map((item, index) => {
-						const Icon = icons[index]; // Har bir elementga mos ikonkani olamiz
+					{features.map((item: Feature, index: number) => {
+						const Icon = icons[index];
 						return (
 							<div
 								key={index}

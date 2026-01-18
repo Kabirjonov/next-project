@@ -1,0 +1,116 @@
+{
+	"navbar": {
+		"signIn": "Sign In",
+		"getStarted": "Get Started Free"
+	},
+	"hero": {
+		"title": "Organize your life with",
+		"brand": "Planny Life",
+		"description": "All-in-one app for task planning, habit building, and goal achievement.",
+		"ctaStart": "Get Started Free",
+		"ctaLearn": "Learn More"
+	},
+	"features": {
+		"heading": "Everything for a productive life",
+		"subHeading": "Planny Life combines the best planning and self-organization tools",
+		"items": [
+			{
+				"title": "Smart Tasks",
+				"desc": "Create, organize, and track tasks with priorities, deadlines, and subtasks"
+			},
+			{
+				"title": "Habits",
+				"desc": "Build healthy habits with daily tracking and progress statistics"
+			},
+			{
+				"title": "Calendar",
+				"desc": "Plan events and meetings with task integration in a unified calendar"
+			},
+			{
+				"title": "AI Assistant",
+				"desc": "Get smart recommendations and help from your personal AI assistant"
+			},
+			{
+				"title": "Mood",
+				"desc": "Track your emotional state and analyze influencing factors"
+			},
+			{
+				"title": "Finance",
+				"desc": "Control income and expenses with categories and analytics"
+			},
+			{
+				"title": "Life Book",
+				"desc": "Keep a personal diary with memories, photos, and reflections"
+			},
+			{
+				"title": "Analytics",
+				"desc": "Get detailed productivity and achievement statistics"
+			},
+			{
+				"title": "Reminders",
+				"desc": "Smart notifications help you not forget important tasks"
+			},
+			{
+				"title": "Social",
+				"desc": "Share progress with friends and participate in challenges"
+			},
+			{
+				"title": "Achievements",
+				"desc": "Earn rewards for productivity and unlock badges"
+			},
+			{
+				"title": "Personalization",
+				"desc": "Customize the app to your needs with persona and theme selection"
+			}
+		]
+	},
+	"cta": {
+		"title": "Ready to change your life?",
+		"description": "Join Planny Life and start your journey to a more organized and productive life today.",
+		"buttonText": "Create Account"
+	},
+	"dashboard": {
+		"greeting": "Good day",
+		"today": "Today",
+		"week": "Week",
+		"weather": "Cloudy",
+		"settings": "Settings",
+		"notifications": "Notifications"
+	},
+	"tasks": {
+		"title": "Tasks",
+		"taskCount": "tasks",
+		"example": "Example: tomorrow at 15:00 meeting with client",
+		"search": "Search tasks...",
+		"createBtn": "Create task",
+		"filters": {
+			"today": "Today",
+			"yesterday": "Yesterday",
+			"tomorrow": "Tomorrow",
+			"week": "Week",
+			"all": "All",
+			"notDone": "Not Done"
+		},
+		"categories": {
+			"all": "All",
+			"personal": "Personal",
+			"work": "Work",
+			"mine": "Mine",
+			"friends": "Friends"
+		},
+		"form": {
+			"title": "New Task",
+			"taskName": "Task name",
+			"description": "Description (optional)",
+			"category": "Category",
+			"dueDate": "Due date",
+			"priority": "Priority",
+			"low": "Low",
+			"medium": "Medium",
+			"high": "High",
+			"create": "Create",
+			"cancel": "Cancel"
+		},
+		"empty": "No tasks found"
+	}
+}

@@ -1,0 +1,116 @@
+{
+	"navbar": {
+		"signIn": "Kirish",
+		"getStarted": "Bepul boshlash"
+	},
+	"hero": {
+		"title": "Hayotingizni tartiblang",
+		"brand": "Planny Life",
+		"description": "Vazifalarni rejalashtirish, odatlarni shakllantirish va maqsadlarga erishish uchun universal ilova.",
+		"ctaStart": "Bepul boshlash",
+		"ctaLearn": "Batafsil"
+	},
+	"features": {
+		"heading": "Mahsuldor hayot uchun barchasi",
+		"subHeading": "Planny Life eng yaxshi rejalashtirish va o'z-o'zini tashkil qilish vositalarini birlashtiradi",
+		"items": [
+			{
+				"title": "Aqlli vazifalar",
+				"desc": "Ustuvorliklar va muddatlar bilan vazifalarni yarating va kuzatib boring"
+			},
+			{
+				"title": "Odatlar",
+				"desc": "Kundalik kuzatuv va statistika orqali sog'lom odatlarni shakllantiring"
+			},
+			{
+				"title": "Kalendar",
+				"desc": "Tadbirlarni rejalashtiring va ularni vazifalar bilan birlashtiring"
+			},
+			{
+				"title": "AI Yordamchi",
+				"desc": "Shaxsiy sun'iy intellekt yordamchisidan aqlli tavsiyalar oling"
+			},
+			{
+				"title": "Kayfiyat",
+				"desc": "Hissiy holatingizni kuzatib boring va ta'sir etuvchi omillarni tahlil qiling"
+			},
+			{
+				"title": "Moliya",
+				"desc": "Daromad va xarajatlarni toifalar va tahlillar orqali nazorat qiling"
+			},
+			{
+				"title": "Hayot kitobi",
+				"desc": "Xotiralar va o'ylaringiz bilan shaxsiy kundalik yuriting"
+			},
+			{
+				"title": "Tahlil",
+				"desc": "Mahsuldorlik va yutuqlarning batafsil statistikasini oling"
+			},
+			{
+				"title": "Eslatmalar",
+				"desc": "Aqlli bildirishnomalar muhim vazifalarni unutmaslikka yordam beradi"
+			},
+			{
+				"title": "Ijtimoiy",
+				"desc": "Do'stlar bilan taraqqiyotni baham ko'ring va chaqiriqlarda qatnashing"
+			},
+			{
+				"title": "Yutuqlar",
+				"desc": "Mahsuldorlik uchun mukofotlar va maxsus nishonlarni qo'lga kiriting"
+			},
+			{
+				"title": "Shaxsiylashtirish",
+				"desc": "Ilovani o'z ehtiyojlaringizga moslab sozlang"
+			}
+		]
+	},
+	"cta": {
+		"title": "Hayotingizni o'zgartirishga tayyormisiz?",
+		"description": "Planny Life-ga qo'shiling va bugun o'zingizni tashkil etilgan va samarali hayotga olib boradigan sayohatingizni boshlang.",
+		"buttonText": "Akkaunt yaratish"
+	},
+	"dashboard": {
+		"greeting": "Xush kelibsiz",
+		"today": "Bugun",
+		"week": "Hafta",
+		"weather": "Bulutli",
+		"settings": "Sozlamalar",
+		"notifications": "Bildirishnomalar"
+	},
+	"tasks": {
+		"title": "Vazifalar",
+		"taskCount": "vazifa",
+		"example": "Misol: ertaga soat 15:00 da mijoz bilan aloqa",
+		"search": "Vazifalarni qidirish...",
+		"createBtn": "Vazifa yaratish",
+		"filters": {
+			"today": "Bugun",
+			"yesterday": "Kecha",
+			"tomorrow": "Ertaga",
+			"week": "Hafta",
+			"all": "Barchasi",
+			"notDone": "Bajarilmagan"
+		},
+		"categories": {
+			"all": "Barchasi",
+			"personal": "Shaxsiy",
+			"work": "Ish",
+			"mine": "Meniki",
+			"friends": "Do'stlar"
+		},
+		"form": {
+			"title": "Yangi vazifa",
+			"taskName": "Vazifa nomi",
+			"description": "Tavsif (ixtiyoriy)",
+			"category": "Kategoriya",
+			"dueDate": "Sana",
+			"priority": "Muhimlik",
+			"low": "Past",
+			"medium": "O'rta",
+			"high": "Yuqori",
+			"create": "Yaratish",
+			"cancel": "Bekor qilish"
+		},
+		"empty": "Vazifalar topilmadi"
+	}
+}

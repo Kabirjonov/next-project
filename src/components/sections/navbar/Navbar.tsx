@@ -3,13 +3,11 @@ import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/Button";
 import { LanguageSwitcher } from "../../shared/LanguageSwitcher";
-import { navContent } from "./navbar.content";
-import { useLangStore } from "@/store/lang.store";
+import { useTranslation } from "react-i18next";
 import Brand from "@/constants/logo";
 
 export default function Navbar() {
-	const { currentLang } = useLangStore();
-	const t = navContent[currentLang];
+	const { t } = useTranslation();
 	return (
 		<header className='fixed top-0 left-0 right-0 z-50  backdrop-blur-lg border-b border-border/50  '>
 			<div className='max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between'>
@@ -32,7 +30,7 @@ export default function Navbar() {
 						href='/auth'
 						className='text-sm font-medium text-white/80 hover:text-secondary transition-colors hidden md:block'
 					>
-						{t.signIn}
+						{t("navbar.signIn")}
 					</Link>
 					<Link href={"/auth"}>
 						<Button
@@ -40,7 +38,7 @@ export default function Navbar() {
 							size='sm'
 							className='rounded-full px-6 shadow-lg shadow-blue-500/20 text-foreground'
 						>
-							{t.getStarted}
+							{t("navbar.getStarted")}
 						</Button>
 					</Link>
 				</div>

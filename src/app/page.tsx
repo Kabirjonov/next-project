@@ -1,18 +1,10 @@
 "use client";
-import Hero from "@/components/sections/hero/hero";
-import Herotion from "@/components/sections/herotion";
-import Features from "@/components/sections/features/features";
-import Cta from "@/components/sections/cta";
-import Footer from "@/components/sections/footer";
+import { useUserStore } from "@/store/user.store";
+import React from "react";
+import HomeUnAuth from "./(marketing)/_home/home";
+import HomeAuth from "./(dashboard)/page";
 
-export default function Home() {
-	return (
-		<>
-			<Hero />
-			<Herotion />
-			<Features />
-			<Cta />
-			<Footer />
-		</>
-	);
+export default function Controller() {
+	const { isAuthenticated } = useUserStore();
+	return <>{isAuthenticated ? <HomeAuth /> : <HomeUnAuth />}</>;
 }

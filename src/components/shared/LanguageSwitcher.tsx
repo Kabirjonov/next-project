@@ -2,21 +2,16 @@
 import React, { useState, useRef, useEffect } from "react";
 import { Globe, ChevronDown } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { useLangStore } from "@/store/lang.store";
-
-const languages = [
-	{ code: "en", name: "English", flag: "🇬🇧" },
-	{ code: "ru", name: "Русский", flag: "🇷🇺" },
-	{ code: "uz", name: "O'zbek", flag: "🇺🇿" },
-] as const;
+import { useTranslation } from "react-i18next";
+import { languages } from "@/constants/lang";
 
 export const LanguageSwitcher = () => {
-	const { currentLang, setLang } = useLangStore();
+	const { i18n } = useTranslation();
 	const [isOpen, setIsOpen] = useState(false);
 	const menuRef = useRef<HTMLDivElement>(null);
 
 	const currentLanguage =
-		languages.find(l => l.code === currentLang) || languages[2];
+		languages.find(l => l.code === (i18n.language as any)) || languages[0];
 
 	useEffect(() => {
 		const handleClickOutside = (e: MouseEvent) => {
@@ -50,12 +45,12 @@ export const LanguageSwitcher = () => {
 						<button
 							key={lng.code}
 							onClick={() => {
-								setLang(lng.code);
+								i18n.changeLanguage(lng.code);
 								setIsOpen(false);
 							}}
 							className={cn(
 								"flex items-center gap-3 w-full px-4 py-2.5 text-sm transition-all rounded-xl",
-								currentLang === lng.code
+								i18n.language === lng.code
 									? "bg-primary/20 text-primary"
 									: "text-white/60 hover:bg-white/5",
 							)}

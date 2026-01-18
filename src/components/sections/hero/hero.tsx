@@ -2,12 +2,20 @@
 import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 import { Button } from "../../ui/Button";
-import { useLangStore } from "@/store/lang.store";
-import { heroContent } from "./Hero.content";
+import { useTranslation } from "react-i18next";
 
 const Hero = () => {
-	const { currentLang } = useLangStore();
-	const t = heroContent[currentLang];
+	const { t } = useTranslation();
+	// Silliq aylantirish funksiyasi
+	const scrollToFeatures = () => {
+		const featuresSection = document.getElementById("features");
+		if (featuresSection) {
+			featuresSection.scrollIntoView({
+				behavior: "smooth", // Silliq harakat
+				block: "start", // Bo'limning boshi ekranda ko'rinsin
+			});
+		}
+	};
 	return (
 		<section className='relative min-h-[70vh] flex flex-col items-center justify-center pt-20 pb-10 overflow-hidden'>
 			{/* Orqa fondagi markaziy nur effekti */}
@@ -31,15 +39,15 @@ const Hero = () => {
 
 				{/* Asosiy Sarlavha (Gradient matn bilan) */}
 				<h1 className='text-4xl md:text-6xl lg:text-7xl font-bold text-white tracking-tight leading-[1.1] mb-6'>
-					{t.title}{" "}
+					{t("hero.title")}{" "}
 					<span className='text-transparent bg-clip-text bg-gradient-to-r from-[#8B7CFF] via-[#5F8BFF] to-[#3B82F6]'>
-						{t.brand}
+						{t("hero.brand")}
 					</span>
 				</h1>
 
 				{/* Tavsif matni */}
 				<p className='max-w-2xl mx-auto text-lg text-white/60 leading-relaxed mb-10'>
-					{t.description}
+					{t("hero.description")}
 				</p>
 
 				{/* Harakatga chaqiruv tugmalari (CTA) */}
@@ -52,11 +60,16 @@ const Hero = () => {
 							<ArrowRight className='w-5 h-5 group-hover:translate-x-1 transition-transform' />
 						}
 					>
-						{t.ctaStart}
+						{t("hero.ctaStart")}
 					</Button>
 
-					<Button variant='outline' size='lg' className='w-full sm:w-auto'>
-						{t.ctaLearn}
+					<Button
+						variant='outline'
+						onClick={scrollToFeatures}
+						size='lg'
+						className='w-full sm:w-auto'
+					>
+						{t("hero.ctaLearn")}
 					</Button>
 				</div>
 
