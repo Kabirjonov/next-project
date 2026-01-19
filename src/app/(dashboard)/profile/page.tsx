@@ -1,5 +1,5 @@
-import ProfilePage from "../_components/ProfilePage";
+import ProfileDashboard from "@/components/dashboard/profile/profiledashboard";
 
 export default function Profile() {
-	return <ProfilePage />;
+	return <><ProfileDashboard/></>;
 }

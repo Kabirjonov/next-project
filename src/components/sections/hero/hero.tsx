@@ -3,6 +3,7 @@ import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 import { Button } from "../../ui/Button";
 import { useTranslation } from "react-i18next";
+import Brand from "@/constants/logo";
 
 const Hero = () => {
 	const { t } = useTranslation();
@@ -28,8 +29,8 @@ const Hero = () => {
 						{/* Logo orqasidagi kichik nur */}
 						<div className='absolute inset-0 bg-primary/30 blur-2xl rounded-full animate-pulse' />
 						<Image
-							src='/logo/logo-DQ6H1IUW.png'
-							alt='Planny Life Logo'
+							src={Brand.logoUrl}
+							alt={Brand.name}
 							fill
 							className='object-contain relative z-10'
 							priority
@@ -40,7 +41,7 @@ const Hero = () => {
 				{/* Asosiy Sarlavha (Gradient matn bilan) */}
 				<h1 className='text-4xl md:text-6xl lg:text-7xl font-bold text-white tracking-tight leading-[1.1] mb-6'>
 					{t("hero.title")}{" "}
-					<span className='text-transparent bg-clip-text bg-gradient-to-r from-[#8B7CFF] via-[#5F8BFF] to-[#3B82F6]'>
+					<span className='text-transparent bg-clip-text' style={{backgroundImage: 'var(--brand-gradient)'}}>
 						{t("hero.brand")}
 					</span>
 				</h1>

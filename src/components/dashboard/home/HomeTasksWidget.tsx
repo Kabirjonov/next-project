@@ -1,12 +1,11 @@
 // src/app/dashboard/_components/TasksWidget.tsx
 "use client";
 
-import React from "react";
 import { ChevronUp, CheckSquare, Plus, ArrowRight } from "lucide-react";
-import { cn } from "@/lib/utils";
+import { dashboardLinks } from "@/constants/dashboardlinks";
+import Link from "next/link";
 
-export const TasksWidget = () => {
-	// Haqiqiy loyihada vazifalar sonini store'dan olasiz
+export const HomeTasksWidget = () => {
 	const tasksCount = 0;
 
 	return (
@@ -15,7 +14,7 @@ export const TasksWidget = () => {
 			<div className='flex items-center justify-between mb-12'>
 				<div className='flex items-center gap-3'>
 					<div className='p-2.5 bg-primary/10 rounded-xl text-primary'>
-						<CheckSquare size={22} />
+						<CheckSquare size={15} />
 					</div>
 					<h3 className='text-xl font-semibold text-white/90'>
 						Задачи сегодня
@@ -39,19 +38,19 @@ export const TasksWidget = () => {
 
 						<div className='space-y-2'>
 							<p className='text-white/40 text-lg'>Нет задач на сегодня</p>
-							<button className='flex items-center gap-2 mx-auto text-primary hover:text-primary/80 font-medium transition-all group/btn'>
+							<Link href={dashboardLinks.task.href} className='flex items-center gap-2 mx-auto text-primary hover:text-primary/80 font-medium transition-all group/btn'>
 								Все задачи
 								<ArrowRight
 									size={18}
 									className='group-hover/btn:translate-x-1 transition-transform'
 								/>
-							</button>
+							</Link>
 						</div>
 					</div>
 				) : (
 					/* Vazifalar ro'yxati (bu yerda map qilinadi) */
 					<div className='w-full space-y-4'>
-						{/* Vazifa kartalari bu yerga keladi */}
+						
 					</div>
 				)}
 			</div>

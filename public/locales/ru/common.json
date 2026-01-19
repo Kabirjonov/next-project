@@ -112,5 +112,96 @@
 			"cancel": "Отмена"
 		},
 		"empty": "Задачи не найдены"
+	},
+	"profile": {
+		"title": "Профиль",
+		"subtitle": "Управление настройками аккаунта",
+		"logout": "Выйти",
+		"tabs": {
+			"general": "Профиль",
+			"friends": "Друзья",
+			"devices": "Устройства",
+			"achievements": "Достижения",
+			"sound": "Звук",
+			"language": "Язык",
+			"telegram": "Telegram",
+			"security": "Безопасность"
+		},
+		"appearance": "Внешний вид",
+		"theme": "Тема оформления",
+		"themes": {
+			"light": "Светлая",
+			"dark": "Тёмная",
+			"calmBlue": "Спокойный синий",
+			"forestGreen": "Лесной зелёный"
+		}
+	},
+	"navigation": {
+		"today": "Сегодня",
+		"tasks": "Задачи",
+		"notes": "Заметки",
+		"aiAssistant": "AI Ассистент",
+		"habits": "Привычки",
+		"finance": "Финансы",
+		"profile": "Профиль"
+	},
+	"habits": {
+		"add": "Добавить",
+		"count": "привычек",
+		"today": "Понедельник",
+		"empty": "Пока привычки не добавлены",
+		"new": "Новая привычка",
+		"title": "Название",
+		"category": "Категория",
+		"days": "Дни недели",
+		"time": "Время напоминаний",
+		"create": "Создать",
+		"creating": "Создание...",
+		"cancel": "Отмена",
+		"categories": {
+			"all": "Все",
+			"personal": "Личное",
+			"health": "Здоровье",
+			"career": "Карьера",
+			"family": "Семья",
+			"finance": "Финансы",
+			"education": "Образование"
+		},
+		"delete": "Удалить",
+		"deleteConfirm": "Вы уверены, что хотите удалить эту привычку?",
+		"startTracking": "Начните трекинг привычек",
+		"startDescription": "Создайте свою первую привычку и начните путь к лучшей версии себя. Маленькие шаги ведут к большим переменам!",
+		"createFirst": "Создать привычку"
+	},
+	"finance": {
+		"title": "Финансы",
+		"search": "Поиск...",
+		"rates": "Курсы",
+		"tabs": {
+			"transactions": "Транзакции",
+			"analytics": "Аналитика",
+			"budgets": "Бюджеты",
+			"forecast": "Прогноз",
+			"debts": "Долги",
+			"reports": "Отчеты"
+		},
+		"cards": {
+			"income": "Доходы",
+			"expenses": "Расходы",
+			"balance": "Баланс"
+		},
+		"transactions": {
+			"title": "Транзакции",
+			"exportCsv": "Экспорт в CSV",
+			"add": "Добавить",
+			"filters": {
+				"all": "Все",
+				"income": "Доходы",
+				"expenses": "Расходы",
+				"categories": "Категории",
+				"dates": "Даты"
+			},
+			"empty": "Нет транзакций"
+		}
 	}
 }

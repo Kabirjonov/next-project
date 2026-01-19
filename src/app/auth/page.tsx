@@ -1,7 +1,8 @@
 "use client";
-import ForgotPassword from "@/components/page/fotgot.auth";
-import LoginAuth from "@/components/page/loginAuth";
-import RegisterAuth from "@/components/page/registerAuth";
+import ForgotPassword from "@/components/authForms/fotgot.auth";
+import LoginAuth from "@/components/authForms/loginAuth";
+import RegisterAuth from "@/components/authForms/registerAuth";
+import Brand from "@/constants/logo";
 import { authStore } from "@/store/authPage.store";
 import { AuthEnum } from "@/types/auth.type";
 import Image from "next/image";
@@ -15,13 +16,13 @@ export default function Auth() {
 			<div className='relative z-10 flex flex-col items-center mb-10 text-center'>
 				<div className='relative w-16 h-16 mb-4'>
 					<Image
-						src='/logo/logo-DQ6H1IUW.png'
-						alt='Planny Life Logo'
+						src={Brand.logoUrl}
+						alt={Brand.name}
 						fill
 						className='object-contain'
 					/>
 				</div>
-				<h1 className='text-3xl font-bold text-white mb-2'>Planny Life</h1>
+				<h1 className='text-3xl font-bold text-white mb-2'>{Brand.name}</h1>
 				<p className='text-white/40 font-light'>Welcome back</p>
 			</div>
 			{authState === AuthEnum.LOGIN && <LoginAuth />}

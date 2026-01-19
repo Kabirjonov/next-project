@@ -40,7 +40,7 @@ const LoginPage = () => {
 			login(data);
 
 			toast.success("Muvaffaqiyatli kirdingiz (Test Mode)");
-			// router.push("/profile");
+			router.push("/profile");
 			// Dashboardga yo'naltirish
 		} catch (error) {
 			toast.error("Xatolik yuz berdi");
@@ -120,7 +120,7 @@ const LoginPage = () => {
 						Don&apos;t have an account?{" "}
 						<span
 							onClick={() => setAuth(AuthEnum.REGISTER)}
-							className='text-[#8B7CFF] hover:text-[#5F8BFF] transition-colors font-medium cursor-pointer'
+							className='text-(--brand-primary) hover:text-(--brand-primary-dark) transition-colors font-medium cursor-pointer'
 						>
 							Sign up
 						</span>
@@ -128,7 +128,7 @@ const LoginPage = () => {
 					<p className='text-sm text-white/40'>
 						<span
 							onClick={() => setAuth(AuthEnum.FORGOTPASSWORD)}
-							className='text-[#8B7CFF] hover:text-[#5F8BFF] transition-colors font-medium cursor-pointer'
+							className='text-(--brand-primary) hover:text-(--brand-primary-dark) transition-colors font-medium cursor-pointer'
 						>
 							Forgot password?
 						</span>

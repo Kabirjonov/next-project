@@ -35,8 +35,8 @@ export default function Navbar() {
 					<Link href={"/auth"}>
 						<Button
 							variant='primary'
-							size='sm'
-							className='rounded-full px-6 shadow-lg shadow-blue-500/20 text-foreground'
+							size='lg'
+							className='rounded-full px-6 shadow-lg shadow-blue-500/20 bg-secondary text-foreground'
 						>
 							{t("navbar.getStarted")}
 						</Button>

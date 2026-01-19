@@ -8,7 +8,8 @@ import api from "@/lib/axios";
 
 export const useAuthActions = () => {
 	const router = useRouter();
-	const { setToken, setUser, setIsAuthenticated } = useUserStore();
+
+	const { setUser, setIsAuthenticated } = useUserStore();
 	// LOGIN MUTATION
 	const loginMutation = useMutation({
 		mutationFn: async (loginData: AuthLogin) => {
@@ -17,7 +18,7 @@ export const useAuthActions = () => {
 		},
 		onSuccess: data => {
 			// 1. Tokenni saqlash
-			setToken(data.token);
+			// setToken(data.token);
 			setUser(data.user);
 			setIsAuthenticated(true);
 

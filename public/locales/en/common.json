@@ -112,5 +112,99 @@
 			"cancel": "Cancel"
 		},
 		"empty": "No tasks found"
+	},
+	"profile": {
+		"title": "Profile",
+		"subtitle": "Manage your account settings and preferences",
+		"logout": "Logout",
+		"nickname": "Nickname:",
+		"notSet": "@not set",
+		"noDescription": "No description",
+		"appearance": "Appearance",
+		"theme": "Theme",
+		"tabs": {
+			"general": "Profile",
+			"friends": "Friends",
+			"devices": "Devices",
+			"achievements": "Achievements",
+			"sound": "Sound",
+			"language": "Language",
+			"telegram": "Telegram",
+			"security": "Security"
+		},
+		"themes": {
+			"light": "Light",
+			"dark": "Dark",
+			"calmBlue": "Calm Blue",
+			"forestGreen": "Forest Green"
+		}
+	},
+	"navigation": {
+		"today": "Today",
+		"tasks": "Tasks",
+		"notes": "Notes",
+		"aiAssistant": "AI Assistant",
+		"habits": "Habits",
+		"finance": "Finance",
+		"profile": "Profile"
+	},
+	"habits": {
+		"add": "Add",
+		"count": "habits",
+		"today": "Today",
+		"empty": "No habits added yet",
+		"new": "New Habit",
+		"title": "Title",
+		"category": "Category",
+		"days": "Days of week",
+		"time": "Reminder time",
+		"create": "Create",
+		"creating": "Creating...",
+		"cancel": "Cancel",
+		"categories": {
+			"all": "All",
+			"personal": "Personal",
+			"health": "Health",
+			"career": "Career",
+			"family": "Family",
+			"finance": "Finance",
+			"education": "Education"
+		},
+		"delete": "Delete",
+		"deleteConfirm": "Are you sure you want to delete this habit?",
+		"startTracking": "Start habit tracking",
+		"startDescription": "Create your first habit and start your journey to a better version of yourself. Small steps lead to big changes!",
+		"createFirst": "Create habit"
+	},
+	"finance": {
+		"title": "Finance",
+		"search": "Search...",
+		"rates": "Rates",
+		"tabs": {
+			"transactions": "Transactions",
+			"analytics": "Analytics",
+			"budgets": "Budgets",
+			"forecast": "Forecast",
+			"debts": "Debts",
+			"reports": "Reports"
+		},
+		"cards": {
+			"income": "Income",
+			"expenses": "Expenses",
+			"balance": "Balance"
+		},
+		"transactions": {
+			"title": "Transactions",
+			"exportCsv": "Export to CSV",
+			"add": "Add",
+			"filters": {
+				"all": "All",
+				"income": "Income",
+				"expenses": "Expenses",
+				"categories": "Categories",
+				"dates": "Dates"
+			},
+			"empty": "No transactions"
+		}
 	}
 }

@@ -15,7 +15,7 @@ export default function Herotion() {
 							key={index}
 							className='flex flex-col items-center gap-2 group cursor-default'
 						>
-							<span className='text-3xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-b from-[#8B7CFF] to-[#3B82F6] transition-all duration-300 group-hover:scale-110'>
+							<span className='text-3xl md:text-5xl font-bold text-transparent bg-clip-text transition-all duration-300 group-hover:scale-110' style={{backgroundImage: 'var(--brand-gradient)'}}>
 								{stat.value}
 							</span>
 							<span className='text-xs md:text-sm text-white/30 uppercase tracking-[0.2em] font-semibold'>

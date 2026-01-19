@@ -112,5 +112,96 @@
 			"cancel": "Bekor qilish"
 		},
 		"empty": "Vazifalar topilmadi"
+	},
+	"profile": {
+		"title": "Profil",
+		"subtitle": "Akkaunt sozlamalarini boshqarish",
+		"logout": "Chiqish",
+		"tabs": {
+			"general": "Profil",
+			"friends": "Do'stlar",
+			"devices": "Qurilmalar",
+			"achievements": "Yutuqlar",
+			"sound": "Ovoz",
+			"language": "Til",
+			"telegram": "Telegram",
+			"security": "Xavfsizlik"
+		},
+		"appearance": "Tashqi ko'rinish",
+		"theme": "Mavzuni sozlash",
+		"themes": {
+			"light": "Yorug'",
+			"dark": "Qorong'i",
+			"calmBlue": "Tinch ko'k",
+			"forestGreen": "O'rmon yashil"
+		}
+	},
+	"navigation": {
+		"today": "Bugun",
+		"tasks": "Vazifalar",
+		"notes": "Eslatmalar",
+		"aiAssistant": "AI Yordamchi",
+		"habits": "Odatlar",
+		"finance": "Moliya",
+		"profile": "Profil"
+	},
+	"habits": {
+		"add": "Qo'shish",
+		"count": "odatlar",
+		"today": "Dushanba",
+		"empty": "Hozircha odatlar qo'shilmagan",
+		"new": "Yangi odat",
+		"title": "Nomi",
+		"category": "Toifa",
+		"days": "Hafta kunlari",
+		"time": "Eslatma vaqti",
+		"create": "Yaratish",
+		"creating": "Yaratilmoqda...",
+		"cancel": "Bekor qilish",
+		"categories": {
+			"all": "Barchasi",
+			"personal": "Shaxsiy",
+			"health": "Salomatlik",
+			"career": "Karyera",
+			"family": "Oila",
+			"finance": "Moliya",
+			"education": "Ta'lim"
+		},
+		"delete": "O'chirish",
+		"deleteConfirm": "Ushbu odatni o'chirmoqchimisiz?",
+		"startTracking": "Odatlarni kuzatishni boshlang",
+		"startDescription": "Birinchi odatingizni yarating va o'zingizning yaxshiroq versiyasiga yo'l boshlang. Kichik qadamlar katta o'zgarishlarga olib keladi!",
+		"createFirst": "Odat yaratish"
+	},
+	"finance": {
+		"title": "Moliya",
+		"search": "Qidiruv...",
+		"rates": "Kurslar",
+		"tabs": {
+			"transactions": "Tranzaksiyalar",
+			"analytics": "Analitika",
+			"budgets": "Byudjetlar",
+			"forecast": "Prognoz",
+			"debts": "Qarzlar",
+			"reports": "Hisobotlar"
+		},
+		"cards": {
+			"income": "Daromadlar",
+			"expenses": "Xarajatlar",
+			"balance": "Balans"
+		},
+		"transactions": {
+			"title": "Tranzaksiyalar",
+			"exportCsv": "CSV ga eksport qilish",
+			"add": "Qo'shish",
+			"filters": {
+				"all": "Barchasi",
+				"income": "Daromadlar",
+				"expenses": "Xarajatlar",
+				"categories": "Toifalar",
+				"dates": "Sanalar"
+			},
+			"empty": "Tranzaksiyalar yo'q"
+		}
 	}
 }

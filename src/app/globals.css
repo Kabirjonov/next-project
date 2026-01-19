@@ -52,6 +52,13 @@
 	/* Neon Glows */
 	--glow-primary: 0 0 20px oklch(0.65 0.22 250 / 0.3);
 	--glow-success: 0 0 10px oklch(0.75 0.15 150 / 0.5);
+
+	/* Custom brand colors */
+	--brand-primary: #8B7CFF;
+	--brand-primary-light: #A699FF;
+	--brand-primary-dark: #5F8BFF;
+	--brand-gradient: linear-gradient(to right, #8B7CFF, #5F8BFF, #3B82F6);
+	--brand-gradient-vertical: linear-gradient(to bottom, #A699FF, #8B7CFF);
 }
 
 @layer base {
