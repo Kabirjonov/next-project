@@ -81,6 +81,20 @@
 		"title": "Tasks",
 		"taskCount": "tasks",
 		"example": "Example: tomorrow at 15:00 meeting with client",
+		"tasks": {
+			"title": "Tasks",
+			"search": "Search...",
+			"filters": {
+				"today": "Today",
+				"yesterday": "Yesterday",
+				"tomorrow": "Tomorrow",
+				"week": "Week",
+				"all": "All",
+				"overdue": "Overdue"
+			},
+			"create": "Create task",
+			"placeholder": "For example: call client tomorrow at 15:00"
+		},
 		"search": "Search tasks...",
 		"createBtn": "Create task",
 		"filters": {

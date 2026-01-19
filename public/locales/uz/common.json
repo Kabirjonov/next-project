@@ -82,14 +82,19 @@
 		"taskCount": "vazifa",
 		"example": "Misol: ertaga soat 15:00 da mijoz bilan aloqa",
 		"search": "Vazifalarni qidirish...",
-		"createBtn": "Vazifa yaratish",
-		"filters": {
-			"today": "Bugun",
-			"yesterday": "Kecha",
-			"tomorrow": "Ertaga",
-			"week": "Hafta",
-			"all": "Barchasi",
-			"notDone": "Bajarilmagan"
+		"tasks": {
+			"title": "Vazifalar",
+			"search": "Qidiruv...",
+			"filters": {
+				"today": "Bugun",
+				"yesterday": "Kecha",
+				"tomorrow": "Ertaga",
+				"week": "Hafta",
+				"all": "Barchasi",
+				"overdue": "Muddati o'tgan"
+			},
+			"create": "Vazifa yaratish",
+			"placeholder": "Masalan: ertaga soat 15:00 da mijoz bilan suhbat qilish"
 		},
 		"categories": {
 			"all": "Barchasi",
