@@ -3,10 +3,12 @@ import React, { useState } from "react";
 import { useLangStore } from "@/store/lang.store"; // Sizning store
 import { languages } from "@/constants/lang"; // Sizning konstantangiz
 import { ChevronDown, Check } from "lucide-react";
+import { useTranslation } from "react-i18next";
 
-export default function ProfileLanguageSection({ t }: { t: any }) {
+export default function ProfileLanguageSection() {
 	const { currentLang, setLang } = useLangStore();
 	const [langOpen, setLangOpen] = useState(false);
+	const { t } = useTranslation();
 
 	// Hozirgi tanlangan til obyektini topish
 	const selectedLang =

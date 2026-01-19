@@ -12,13 +12,13 @@ import {
 } from "lucide-react";
 import { ProfileTabs } from "./profileTaps";
 import { useRouter } from "next/navigation";
+import ThemeToggle from "./ThemeToggle";
 
 export default function ProfileDashboard() {
 	const { t } = useTranslation();
 	const router = useRouter()
 	const { user, logout } = useUserStore();
 	const [activeTab, setActiveTab] = useState(t("profile.tabs.general"));
-	const [theme, setTheme] = useState("Dark");
 	const logOut = () => {
 		logout();
 		router.push("/");
@@ -34,9 +34,7 @@ export default function ProfileDashboard() {
 					<p className='text-gray-400 text-sm'>{t("profile.subtitle")}</p>
 				</div>
 				<div className='flex gap-3'>
-					<button className='p-2 hover:bg-white/5 rounded-lg transition-colors'>
-						<Moon size={20} />
-					</button>
+					<ThemeToggle />
 					<button
 						onClick={() => logOut()}
 						className='flex items-center gap-2 bg-white/5 hover:bg-white/10 border border-white/10 px-4 py-2 rounded-xl transition-all'

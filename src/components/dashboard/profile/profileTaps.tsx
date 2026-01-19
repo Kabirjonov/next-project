@@ -1,5 +1,5 @@
 "use client"
-import  { useState } from 'react';
+import { useState } from 'react';
 import {Globe,   Settings,
     Users,
     Laptop,
@@ -15,9 +15,34 @@ import SoundTap from './taps/soundTap';
 import LanguageTap from './taps/languageTap';
 import TelegramTaps from './taps/TelegramTaps';
 import SecurityTap from './taps/security';
+import { useThemeStore } from '@/store/theme.store';
+import { THEMES } from '@/constants/themes';
 
 export const ProfileTabs = ({ t }: { t: any }) => {
     const [activeTab, setActiveTab] = useState(t("profile.tabs.general"));
+    const { theme, setTheme } = useThemeStore();
+
+    // Apply theme to document root
+    const applyTheme = (selectedTheme: string) => {
+        const root = document.documentElement;
+        
+        // Remove all theme classes
+        root.classList.remove('light', 'dark', 'deepBlue', 'purple', 'oled');
+        
+        // Add new theme class
+        root.classList.add(selectedTheme);
+        
+        // Update CSS variables for theme colors
+        const selectedThemeData = THEMES.find(theme => theme.id === selectedTheme);
+        if (selectedThemeData?.cssVariables) {
+            Object.entries(selectedThemeData.cssVariables).forEach(([key, value]) => {
+                root.style.setProperty(key, value);
+            });
+        }
+        
+        // Store theme
+        setTheme(selectedTheme as any);
+    };
 
     // Tablar ro'yxati
   
