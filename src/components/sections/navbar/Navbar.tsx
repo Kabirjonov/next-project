@@ -28,16 +28,12 @@ export default function Navbar() {
 					<LanguageSwitcher />
 					<Link
 						href='/auth'
-						className='text-sm font-medium text-white/80 hover:text-secondary transition-colors hidden md:block'
+						className='text-sm nav-item-glow font-medium text-foreground  hidden md:block'
 					>
 						{t("navbar.signIn")}
 					</Link>
 					<Link href={"/auth"}>
-						<Button
-							variant='primary'
-							size='lg'
-							className='rounded-full px-6 shadow-lg shadow-blue-500/20 bg-secondary text-foreground'
-						>
+						<Button variant='primary' size='sm'>
 							{t("navbar.getStarted")}
 						</Button>
 					</Link>

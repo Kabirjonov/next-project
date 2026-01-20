@@ -1,33 +1,23 @@
 "use client";
 
-import React, { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { useUserStore } from "@/store/user.store";
-import {
-	Moon,
-	LogOut,
-	Edit3,
-	Camera,
-
-} from "lucide-react";
+import { LogOut, Edit3, Camera } from "lucide-react";
 import { ProfileTabs } from "./profileTaps";
 import { useRouter } from "next/navigation";
 import ThemeToggle from "./ThemeToggle";
 
 export default function ProfileDashboard() {
 	const { t } = useTranslation();
-	const router = useRouter()
+	const router = useRouter();
 	const { user, logout } = useUserStore();
-	const [activeTab, setActiveTab] = useState(t("profile.tabs.general"));
 	const logOut = () => {
 		logout();
 		router.push("/");
 	};
 
-
-
 	return (
-		<div className=' pt-8 pb-20 text-white animate-in fade-in duration-500'>
+		<div className=' pt-8 pb-20  text-white animate-in fade-in duration-500'>
 			<div className='flex justify-between items-center mb-2'>
 				<div>
 					<h1 className='text-3xl font-bold'>{t("profile.title")}</h1>
@@ -46,7 +36,7 @@ export default function ProfileDashboard() {
 			</div>
 
 			{/* 2. USER INFO CARD */}
-			<div className=' border border-white/5 rounded-[2rem] p-8 mb-6 mt-8 relative group'>
+			<div className=' border border-white/5 neon-shadow rounded-[2rem] p-8 mb-6 mt-8 relative group'>
 				<div className='flex items-center gap-6'>
 					<div className='relative'>
 						<div className='w-24 h-24 bg-[#21262D] rounded-full flex items-center justify-center text-3xl font-bold border-2 border-white/5'>
@@ -92,8 +82,7 @@ export default function ProfileDashboard() {
 				</div>
 			</div>
 
-
-			<ProfileTabs t={t} />
+			<ProfileTabs />
 		</div>
 	);
 }

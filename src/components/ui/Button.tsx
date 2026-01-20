@@ -17,11 +17,11 @@ const buttonVariants = cva(
 			variant: {
 				// Screenshotdagi asosiy gradient tugma
 				primary:
-					"text-white " +
-					"shadow-[0_0_15px_rgba(139,119,255,0.3)] " + // Oddiy holatda
+					"text-background " +
+					// "shadow-[0_0_15px_rgba(139,119,255,0.3)] " + // Oddiy holatda
 					"hover:shadow-[0_0_40px_rgba(139,119,255,0.5)] hover:-translate-y-0.5 " + // Hoverda
 					"border-none " +
-					"bg-[var(--brand-gradient)]",
+					"bg-brand-blue bg-gradient-to-r from-purple-500 via-brand-blue to-primary ",
 
 				// Outline: Hoverda nozik oqish nur va fon o'zgarishi
 				outline:

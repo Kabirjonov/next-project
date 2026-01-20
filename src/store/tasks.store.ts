@@ -28,6 +28,7 @@ interface TaskState {
 	updateTask: (id: string, task: Partial<Task>) => void;
 	toggleTask: (id: string) => void;
 	getTasks: (filter: TaskFilter, category: TaskCategory) => Task[];
+	laoding?: boolean;
 }
 
 export const useTaskStore = create<TaskState>()(

@@ -5,11 +5,13 @@ import { FinanceTransactionHeader } from "@/components/dashboard/finance/finance
 import { FinanceTransactionList } from "@/components/dashboard/finance/financeTranactionList";
 
 export default function Finance() {
-	return <div>
-    <FinanceController />
-	<FinanceCards />
-	<FinanceTransactionHeader />
-	<FilterTabs />
-	<FinanceTransactionList />
-	</div>;
+	return (
+		<div>
+			<FinanceController />
+			<FinanceCards />
+			<FinanceTransactionHeader />
+			<FilterTabs />
+			<FinanceTransactionList />
+		</div>
+	);
 }

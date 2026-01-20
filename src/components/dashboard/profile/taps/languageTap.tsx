@@ -2,8 +2,10 @@
 
 import ProfileLanguageSection from "../langswitch";
 import { useState } from "react";
+import { useTranslation } from "react-i18next";
 
 const LanguageTap = () => {
+	const { t } = useTranslation();
 	// Switchlar uchun vaqtinchalik holat (Storega qo'shmaguningizcha)
 	const [autoTranslate, setAutoTranslate] = useState(true);
 	const [aiTips, setAiTips] = useState(true);
@@ -14,7 +16,7 @@ const LanguageTap = () => {
 				{/* 1. Til tanlash */}
 				<div className='py-4 space-y-4'>
 					<label className='text-white text-sm font-medium ml-1'>
-						Язык интерфейса
+						{t('profile.language.interfaceLanguage')}
 					</label>
 					<ProfileLanguageSection />
 				</div>
@@ -23,8 +25,8 @@ const LanguageTap = () => {
 
 				{/* 2. Avtomatik tarjima */}
 				<SettingSwitch
-					title='Автоматический перевод'
-					description='Переводить задачи и привычки при смене языка'
+					title={t('profile.language.autoTranslate')}
+					description={t('profile.language.autoTranslateDesc')}
 					isEnabled={autoTranslate}
 					onToggle={() => setAutoTranslate(!autoTranslate)}
 				/>
@@ -32,8 +34,8 @@ const LanguageTap = () => {
 				<div className='h-[1px] bg-white/5 w-full' />
 				{/* 3. AI Maslahatlar */}
 				<SettingSwitch
-					title='AI советы'
-					description='Получать персональные рекомендации от AI'
+					title={t('profile.language.aiTips')}
+					description={t('profile.language.aiTipsDesc')}
 					isEnabled={aiTips}
 					onToggle={() => setAiTips(!aiTips)}
 				/>

@@ -149,8 +149,75 @@
 		"themes": {
 			"light": "Light",
 			"dark": "Dark",
-			"calmBlue": "Calm Blue",
-			"forestGreen": "Forest Green"
+			"deepBlue": "Deep Blue",
+			"purple": "Purple",
+			"oled": "Oled"
+		},
+		"language": {
+			"interfaceLanguage": "Interface Language",
+			"autoTranslate": "Auto Translate",
+			"autoTranslateDesc": "Translate tasks and habits when language changes",
+			"aiTips": "AI Tips",
+			"aiTipsDesc": "Get personalized recommendations from AI"
+		},
+		"achievements": {
+			"title": "Achievements",
+			"unlockedCount": "of",
+			"unlocked": "unlocked",
+			"lockMessage": "Complete habits and participate in challenges to unlock achievements! 🎯",
+			"items": [
+				{
+					"title": "First Steps",
+					"description": "Completed 3 days in a row"
+				},
+				{
+					"title": "Star Start",
+					"description": "Completed 7 days in a row"
+				},
+				{
+					"title": "On Fire",
+					"description": "Completed 14 days in a row"
+				},
+				{
+					"title": "Diamond",
+					"description": "Completed 30 days in a row"
+				},
+				{
+					"title": "Habit King",
+					"description": "Completed 100 days in a row"
+				},
+				{
+					"title": "Athlete",
+					"description": "10 sports workouts"
+				},
+				{
+					"title": "Book Lover",
+					"description": "20 reading sessions"
+				},
+				{
+					"title": "Zen Master",
+					"description": "15 meditations"
+				},
+				{
+					"title": "Water Drinker",
+					"description": "30 days of drinking water"
+				},
+				{
+					"title": "Early Bird",
+					"description": "20 early wake-ups"
+				}
+			]
+		},
+		"sound": {
+			"title": "Enable Sounds",
+			"subtitle": "Sound notifications and effects",
+			"soundType": "Sound Type",
+			"soundOptions": {
+				"bell": "Bell",
+				"notification": "Notification",
+				"alarm": "Alarm"
+			},
+			"volume": "Volume"
 		}
 	},
 	"navigation": {

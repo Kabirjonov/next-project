@@ -13,12 +13,12 @@ export default function Herotion() {
 					].map((stat, index) => (
 						<div
 							key={index}
-							className='flex flex-col items-center gap-2 group cursor-default'
+							className='flex flex-col items-center gap-y-3 group cursor-default'
 						>
-							<span className='text-3xl md:text-5xl font-bold text-transparent bg-clip-text transition-all duration-300 group-hover:scale-110' style={{backgroundImage: 'var(--brand-gradient)'}}>
+							<span className='text-3xl md:text-5xl font-bold text-brand-purple bg-clip-text transition-all duration-300 group-hover:scale-110'>
 								{stat.value}
 							</span>
-							<span className='text-xs md:text-sm text-white/30 uppercase tracking-[0.2em] font-semibold'>
+							<span className='text-xs md:text-sm text-foreground/20 uppercase tracking-[0.2em] font-semibold'>
 								{stat.label}
 							</span>
 						</div>

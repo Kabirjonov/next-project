@@ -37,20 +37,17 @@ const Hero = () => {
 						/>
 					</div>
 				</div>
-
 				{/* Asosiy Sarlavha (Gradient matn bilan) */}
 				<h1 className='text-4xl md:text-6xl lg:text-7xl font-bold text-white tracking-tight leading-[1.1] mb-6'>
 					{t("hero.title")}{" "}
-					<span className='text-transparent bg-clip-text' style={{backgroundImage: 'var(--brand-gradient)'}}>
-						{t("hero.brand")}
+					<span className='text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-brand-blue  to-primary'>
+						{Brand.name}
 					</span>
 				</h1>
-
 				{/* Tavsif matni */}
 				<p className='max-w-2xl mx-auto text-lg text-white/60 leading-relaxed mb-10'>
 					{t("hero.description")}
 				</p>
-
 				{/* Harakatga chaqiruv tugmalari (CTA) */}
 				<div className='flex flex-col sm:flex-row items-center justify-center gap-4 '>
 					<Button
@@ -73,7 +70,6 @@ const Hero = () => {
 						{t("hero.ctaLearn")}
 					</Button>
 				</div>
-
 				{/* Statistika qismi (Bottom Stats) */}
 			</div>
 		</section>

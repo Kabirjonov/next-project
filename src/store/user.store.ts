@@ -8,12 +8,14 @@ interface UserState {
 	login: (user: IUser) => void;
 	logout: () => void;
 	token?: string;
+	loading?: boolean;
 }
 
 export const useUserStore = create<UserState>()(
 	persist(
 		set => ({
 			isAuthenticated: false,
+			loading: false,
 			user: null,
 			login: user =>
 				set({

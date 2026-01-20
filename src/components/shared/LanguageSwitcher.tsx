@@ -26,7 +26,7 @@ export const LanguageSwitcher = () => {
 		<div className='relative' ref={menuRef}>
 			<button
 				onClick={() => setIsOpen(!isOpen)}
-				className='flex items-center gap-2 text-sm font-medium text-white/60 hover:text-white transition-all cursor-pointer'
+				className='flex nav-item-glow items-center gap-2 text-sm font-medium text-white/60 hover:text-white transition-all cursor-pointer'
 			>
 				<Globe size={18} />
 				<span className='flex gap-1'>

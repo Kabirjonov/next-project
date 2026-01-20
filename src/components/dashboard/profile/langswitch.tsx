@@ -1,26 +1,27 @@
 "use client";
 import React, { useState } from "react";
-import { useLangStore } from "@/store/lang.store"; // Sizning store
-import { languages } from "@/constants/lang"; // Sizning konstantangiz
+import { languages } from "@/constants/lang";
 import { ChevronDown, Check } from "lucide-react";
 import { useTranslation } from "react-i18next";
 
 export default function ProfileLanguageSection() {
-	const { currentLang, setLang } = useLangStore();
 	const [langOpen, setLangOpen] = useState(false);
-	const { t } = useTranslation();
+	const { i18n, t } = useTranslation();
 
-	// Hozirgi tanlangan til obyektini topish
+	const currentLang = i18n.language;
+
 	const selectedLang =
 		languages.find(l => l.code === currentLang) || languages[0];
 
 	return (
 		<div className='space-y-2 relative'>
-			<label className='text-sm text-gray-400'>{t("interface_language")}</label>
+			<label className='text-sm text-gray-400'>
+				{t("profile.language.interfaceLanguage")}
+			</label>
 
-			{/* Asosiy Selector Tugmasi */}
+			{/* Selector button */}
 			<button
-				onClick={() => setLangOpen(!langOpen)}
+				onClick={() => setLangOpen(prev => !prev)}
 				className={`w-full flex justify-between items-center bg-[#0F1219] border p-4 rounded-2xl hover:bg-[#1c2128] transition-all ${
 					langOpen
 						? "border-purple-500 shadow-[0_0_15px_rgba(168,85,247,0.15)]"
@@ -29,18 +30,22 @@ export default function ProfileLanguageSection() {
 			>
 				<span className='flex items-center gap-3'>
 					<span className='text-xl'>{selectedLang.flag}</span>
-					<span className='text-white font-medium'>{selectedLang.name}</span>
+					<span className='text-white font-medium'>
+						{selectedLang.name}
+					</span>
 				</span>
 				<ChevronDown
-					className={`transition-transform duration-300 ${langOpen ? "rotate-180" : ""}`}
 					size={20}
+					className={`transition-transform duration-300 ${
+						langOpen ? "rotate-180" : ""
+					}`}
 				/>
 			</button>
 
-			{/* Dropdown Menu */}
+			{/* Dropdown */}
 			{langOpen && (
 				<>
-					{/* Ekranning istalgan joyini bosganda yopilishi uchun overlay */}
+					{/* Overlay */}
 					<div
 						className='fixed inset-0 z-40'
 						onClick={() => setLangOpen(false)}
@@ -51,7 +56,7 @@ export default function ProfileLanguageSection() {
 							<button
 								key={lang.code}
 								onClick={() => {
-									setLang(lang.code); // Store'dagi setLang ishlatiladi
+									i18n.changeLanguage(lang.code);
 									setLangOpen(false);
 								}}
 								className='w-full flex justify-between items-center px-6 py-4 hover:bg-white/5 transition-colors group'
@@ -61,7 +66,11 @@ export default function ProfileLanguageSection() {
 										{lang.flag}
 									</span>
 									<span
-										className={`${currentLang === lang.code ? "text-white" : "text-gray-400"}`}
+										className={
+											currentLang === lang.code
+												? "text-white"
+												: "text-gray-400"
+										}
 									>
 										{lang.name}
 									</span>

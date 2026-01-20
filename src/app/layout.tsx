@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Brand from "@/constants/logo";
-import { I18nProvider } from "@/providers/i18n-provider";
 import QueryProvider from "@/providers/QueryProvider";
-
+import I18nProvider from "@/providers/i18n-provider";
+import "@/i18n/config";
 const geistSans = Geist({
 	variable: "--font-geist-sans",
 	subsets: ["latin"],
@@ -30,9 +30,9 @@ export default function RootLayout({
 			<body
 				className={`${geistSans.variable} ${geistMono.variable} antialiased`}
 			>
-				<QueryProvider>
-					<I18nProvider>{children}</I18nProvider>
-				</QueryProvider>
+				<I18nProvider>
+					<QueryProvider>{children}</QueryProvider>
+				</I18nProvider>
 			</body>
 		</html>
 	);

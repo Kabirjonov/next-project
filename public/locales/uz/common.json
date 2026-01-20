@@ -137,8 +137,75 @@
 		"themes": {
 			"light": "Yorug'",
 			"dark": "Qorong'i",
-			"calmBlue": "Tinch ko'k",
-			"forestGreen": "O'rmon yashil"
+			"deepBlue": "Chuqur ko'k",
+			"purple": "Binafsha",
+			"oled": "Oled"
+		},
+		"language": {
+			"interfaceLanguage": "Interfeys tili",
+			"autoTranslate": "Avtomatik tarjima",
+			"autoTranslateDesc": "Til o'zgarganda vazifalar va odatlarni tarjima qilish",
+			"aiTips": "AI maslahatlari",
+			"aiTipsDesc": "AI dan shaxsiy tavsiyalar olish"
+		},
+		"achievements": {
+			"title": "Yutuqlar",
+			"unlockedCount": "ta",
+			"unlocked": "ochildi",
+			"lockMessage": "Yutuqlarni ochish uchun odatlarni bajarib va chavkalanmalarda qatnashing! 🎯",
+			"items": [
+				{
+					"title": "Birinchi qadamlar",
+					"description": "3 kun ketma-ket bajarildi"
+				},
+				{
+					"title": "Yulduzli boshlash",
+					"description": "7 kun ketma-ket bajarildi"
+				},
+				{
+					"title": "Olovda",
+					"description": "14 kun ketma-ket bajarildi"
+				},
+				{
+					"title": "Olmaz",
+					"description": "30 kun ketma-ket bajarildi"
+				},
+				{
+					"title": "Odatlar sho'hroyi",
+					"description": "100 kun ketma-ket bajarildi"
+				},
+				{
+					"title": "Sportchi",
+					"description": "10 ta sport mashq"
+				},
+				{
+					"title": "Kitob sevuchi",
+					"description": "20 ta o'qish sessiyasi"
+				},
+				{
+					"title": "Zen ustasi",
+					"description": "15 ta meditatsiya"
+				},
+				{
+					"title": "Suv ichuvchi",
+					"description": "30 kun suv ichish"
+				},
+				{
+					"title": "Erta turuvchi",
+					"description": "20 ta erta turilgan kun"
+				}
+			]
+		},
+		"sound": {
+			"title": "Ovozlarni yoqish",
+			"subtitle": "Ovozli bildirishnomalar va effektlar",
+			"soundType": "Ovoz turi",
+			"soundOptions": {
+				"bell": "Zang",
+				"notification": "Bildirishnoma",
+				"alarm": "Alarm"
+			},
+			"volume": "Ovoz kuchlanishi"
 		}
 	},
 	"navigation": {

@@ -78,3 +78,36 @@
 		min-height: 100vh;
 	}
 }
+
+@layer utilities {
+	/* Maxsus 'neon-shadow' klassi:
+    - Oddiy holatda: Nozikroq, shaffofroq binafsha soya.
+    - Hover holatida: Kattaroq, yorqinroq va quyuqroq binafsha soya.
+    - transition-all duration-300: O'tish effektini silliq qiladi.
+  */
+	.neon-shadow {
+		@apply shadow-[0_0_15px_rgba(139,92,246,0.3)] 
+           hover:shadow-[0_0_30px_rgba(139,92,246,0.6)] 
+           transition-all duration-300 ease-in-out;
+	}
+	.nav-item-glow {
+		/* Normal holat: juda nozik soya */
+		@apply shadow-[0_0_15px_rgba(139,92,246,0.15)] 
+           transition-all duration-300 ease-out;
+
+		/* Hover holati: soya kuchayadi va fon bir oz yorishadi */
+		&:hover {
+			@apply shadow-[0_0_25px_rgba(139,92,246,0.4)];
+		}
+	}
+	.profile-tab {
+		@apply shadow-[0_0_40px_rgba(139,124,255,0.05)]
+           transition-all duration-300 ease-in-out;
+	}
+}
+@layer components {
+	/* Maxsus oynasimon (glass) effekt uchun klass */
+	.glass-card {
+		@apply bg-glass-bg border-glass-border backdrop-blur-md;
+	}
+}
